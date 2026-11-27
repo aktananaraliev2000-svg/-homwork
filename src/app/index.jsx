@@ -20,9 +20,9 @@ export default function Index() {
       <Text style={styles.pageTitle}>Мен жөнүндө</Text>
 
       <View style={styles.card}>
-        <Text style={styles.name}>Аты-жөнүңүздү бул жерге жазыңыз</Text>
+        <Text style={styles.name}>Анаралиев Актан</Text>
         <Text style={styles.profession}>Окуучу · Мобилдик тиркемелерди үйрөнүп жатам</Text>
-        <Text style={styles.info}>Шаар: шаарыңызды жазыңыз</Text>
+        <Text style={styles.info}>Бишкек</Text>
         <Text style={styles.bio}>
           Мен программалоону үйрөнүп жатам. Мага сайттарды жана мобилдик
           тиркемелерди жасоо жагат. Келечекте күчтүү программист болгум келет.
