@@ -13,6 +13,8 @@ const goals = [
 const hobbies = ['Волейбол', 'Китеп окуу', 'Музыка', 'Саякат'];
 
 export default function Index() {
+  console.log('Мен жөнүндө экраны ачылды');
+
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
       <Text style={styles.pageTitle}>Мен жөнүндө</Text>
