@@ -11,7 +11,9 @@ export default function RootLayout() {
         headerShadowVisible: false,
       }}
     >
-      <Stack.Screen name="index" options={{ title: 'Мен жөнүндө' }} />
+      <Stack.Screen name="index" options={{ title: 'Катталуу' }} />
+      <Stack.Screen name="register" options={{ title: 'Катталуу' }} />
+      <Stack.Screen name="login" options={{ title: 'Кирүү' }} />
     </Stack>
   );
 }
